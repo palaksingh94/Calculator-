@@ -1,2 +1,39 @@
 # Calculator-
-Successfully completed a To-Do List application using Python as part of my internship at CodSoft. This project helped me understand task management logic, user input handling, and basic file operations in Python. It enhanced my problem-solving skills  in Python programming.  #CodSoft #CodSoftInternship #PythonProgramming #ToDoList 
+Creating a calculator in Python is a popular beginner project that involves using fundamental programming concepts such as user input, functions, conditional statements, and error handling. The process allows developers to build both simple command-line tools and more complex graphical interfaces. 
+# Simple Calculator
+
+# Input two numbers
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+# Display operation choices
+print("\nSelect Operation:")
+print("1. Addition (+)")
+print("2. Subtraction (-)")
+print("3. Multiplication (*)")
+print("4. Division (/)")
+
+choice = input("Enter your choice (1-4): ")
+
+# Perform calculation
+if choice == "1":
+    result = num1 + num2
+    print(f"\nResult: {num1} + {num2} = {result}")
+
+elif choice == "2":
+    result = num1 - num2
+    print(f"\nResult: {num1} - {num2} = {result}")
+
+elif choice == "3":
+    result = num1 * num2
+    print(f"\nResult: {num1} * {num2} = {result}")
+
+elif choice == "4":
+    if num2 != 0:
+        result = num1 / num2
+        print(f"\nResult: {num1} / {num2} = {result}")
+    else:
+        print("\nError: Division by zero is not allowed.")
+
+else:
+    print("\nInvalid operation choice.")
